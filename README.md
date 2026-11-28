@@ -18,16 +18,16 @@ mateus@pc:~$ sudo chmod a+x welcome.sh && ./welcome.sh
 
 ```
 
-#### 👨‍💻 About me
+#### 👨‍💻 About Me
 
-My name is Mateus Elias, I'm 24 years and passionate about learning new programming languages and helping others by using technology. 
+Hi, I'm Zunaid, a Software Engineer. I build web applications and backend systems.
 
-- 🖥️ Software Engineer
-- 🎓 B.Sc. Student of Computer Science @ CIn/UFPE
+- 🛠️ I enjoy designing APIs and building responsive interfaces.
+- 🚀 I’m currently exploring real-time features and multi-tenant SaaS architecture.
 
-#### 📈 My stats
+#### 📈 My GitHub Stats
 
 <div id="my-stats">
-  <img height="180em" src="https://github-readme-stats-inky-nu-25.vercel.app/api?username=zunaiddev&theme=aura_dark&show_icons=true&count_private=true&cache_seconds=86400"/>
-  <img height="180em" src="https://github-readme-stats-inky-nu-25.vercel.app/api/top-langs/?username=mateuseap&layout=compact&theme=aura_dark&langs_count=12&hide=Verilog,SystemVerilog,Jupyter%20Notebook,Coq,ASP.NET,HTML,CSS,Dockerfile&cache_seconds=86400"/>
+  <img height="180" alt="Zunaid's GitHub stats" src="https://github-readme-stats-inky-nu-25.vercel.app/api?username=zunaiddev&amp;theme=aura_dark&amp;show_icons=true&amp;count_private=true&amp;cache_seconds=86400" />
+  <img height="180" alt="Zunaid's GitHub contribution streak" src="https://streak-stats.demolab.com/?user=zunaiddev&amp;theme=aura-dark" />
 </div>
