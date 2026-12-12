@@ -18,24 +18,66 @@ zunaid@linux:~$ bash welcome.sh
                                           \___)=(___/
 ```
 
-## About Me
+I’m Zunaid, a software engineer building backend systems and full-stack web applications. I work on multi-tenant APIs, real-time messaging, and the React interfaces that bring them together.
 
-I build web applications and backend systems with Java, Spring Boot, TypeScript, and React. My recent work includes a multi-tenant field service platform and a CRM with real-time messaging.
+[Selected work](#selected-work) · [Tech stack](#tech-stack) · [GitHub activity](#github-activity)
 
-## Technologies
+---
 
-| Area | Technologies |
-| --- | --- |
-| Languages | Java, TypeScript, JavaScript |
-| Backend | Spring Boot, NestJS, Express |
-| Frontend | React, Tailwind CSS |
-| Databases and caching | PostgreSQL, MySQL, MongoDB, Redis |
-| Real-time communication | WebSocket, STOMP, Socket.IO |
-| Development and deployment | Docker, GitHub Actions |
+### Selected Work
 
-## GitHub Activity
+```console
+zunaid@linux:~$ ls projects/
+fieldops-ai/    digi-mobile-crm/
+```
 
-<img height="160" alt="Zunaid's GitHub statistics" src="https://github-readme-stats-inky-nu-25.vercel.app/api?username=zunaiddev&amp;theme=aura_dark&amp;show_icons=true&amp;count_private=true&amp;cache_seconds=86400" />
-<img height="160" alt="Zunaid's GitHub contribution streak" src="https://streak-stats.demolab.com/?user=zunaiddev&amp;theme=aura-dark" />
+<details open>
+<summary><strong>FieldOps AI</strong> — Multi-tenant field service platform</summary>
+
+Manage customers, service requests, technicians, and work orders from one application.
+
+- Scoped customer and technician data by organization and enforced role-based access.
+- Built a customer portal for submitting service requests and added scheduling and technician availability.
+
+**Stack** · NestJS, TypeORM, PostgreSQL, Redis, React
+
+[Open the FieldOps AI demo](https://field-ops-ai.netlify.app/auth/login)
+
+</details>
+
+<details>
+<summary><strong>Digi Mobile CRM</strong> — Real-time messaging</summary>
+
+Built the backend for direct messaging in a CRM using Spring Boot and WebSocket.
+
+- Authenticated STOMP connections with JWT.
+- Restricted conversation subscriptions to authorized members.
+
+**Stack** · Java, Spring Boot, Spring Security, PostgreSQL, WebSocket, STOMP, React
+
+</details>
+
+### Tech Stack
+
+<details>
+<summary><code>cat stack.yml</code> — Languages, frameworks, and tools</summary>
+
+```yaml
+languages: [Java, TypeScript, JavaScript]
+backend: [Spring Boot, NestJS, Express]
+frontend: [React, Tailwind CSS]
+data: [PostgreSQL, MySQL, MongoDB, Redis]
+realtime: [WebSocket, STOMP, Socket.IO]
+tooling: [Docker, GitHub Actions]
+```
+
+</details>
+
+### GitHub Activity
+
+[Recent activity](https://github.com/zunaiddev?tab=overview) · [Repositories](https://github.com/zunaiddev?tab=repositories) · [GitLab](https://gitlab.com/zunaid.dev)
+
+[![Zunaid's GitHub statistics](https://github-readme-stats-inky-nu-25.vercel.app/api?username=zunaiddev&theme=aura_dark&show_icons=true&count_private=true&cache_seconds=86400)](https://github.com/zunaiddev?tab=overview)
+[![Zunaid's GitHub contribution streak](https://streak-stats.demolab.com/?user=zunaiddev&theme=aura-dark)](https://github.com/zunaiddev?tab=overview)
 
 ![GitHub profile views](https://komarev.com/ghpvc/?username=zunaiddev&color=374151)
