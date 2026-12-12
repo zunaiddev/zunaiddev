@@ -1,33 +1,41 @@
-![](https://komarev.com/ghpvc/?username=mateuseap&color=red)
+# Zunaid
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwLDAsMjU2LDI1NiIgd2lkdGg9IjUwcHgiIGhlaWdodD0iNTBweCIgZmlsbC1ydWxlPSJub256ZXJvIj48ZyBmaWxsPSIjZmZmZmZmIiBmaWxsLXJ1bGU9Im5vbnplcm8iIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBzdHJva2UtZGFzaGFycmF5PSIiIHN0cm9rZS1kYXNob2Zmc2V0PSIwIiBmb250LWZhbWlseT0ibm9uZSIgZm9udC13ZWlnaHQ9Im5vbmUiIGZvbnQtc2l6ZT0ibm9uZSIgdGV4dC1hbmNob3I9Im5vbmUiIHN0eWxlPSJtaXgtYmxlbmQtbW9kZTogbm9ybWFsIj48ZyB0cmFuc2Zvcm09InNjYWxlKDUuMTIsNS4xMikiPjxwYXRoIGQ9Ik00MSw0aC0zMmMtMi43NiwwIC01LDIuMjQgLTUsNXYzMmMwLDIuNzYgMi4yNCw1IDUsNWgzMmMyLjc2LDAgNSwtMi4yNCA1LC01di0zMmMwLC0yLjc2IC0yLjI0LC01IC01LC01ek0xNywyMHYxOWgtNnYtMTl6TTExLDE0LjQ3YzAsLTEuNCAxLjIsLTIuNDcgMywtMi40N2MxLjgsMCAyLjkzLDEuMDcgMywyLjQ3YzAsMS40IC0xLjEyLDIuNTMgLTMsMi41M2MtMS44LDAgLTMsLTEuMTMgLTMsLTIuNTN6TTM5LDM5aC02YzAsMCAwLC05LjI2IDAsLTEwYzAsLTIgLTEsLTQgLTMuNSwtNC4wNGgtMC4wOGMtMi40MiwwIC0zLjQyLDIuMDYgLTMuNDIsNC4wNGMwLDAuOTEgMCwxMCAwLDEwaC02di0xOWg2djIuNTZjMCwwIDEuOTMsLTIuNTYgNS44MSwtMi41NmMzLjk3LDAgNy4xOSwyLjczIDcuMTksOC4yNnoiPjwvcGF0aD48L2c+PC9nPjwvc3ZnPg==&size=large)](https://www.linkedin.com/in/mateuseliasdeandradepereira/)
-[![Email](https://img.shields.io/badge/Email-%233A1A6D?style=flat&logo=protonmail&logoColor=white&size=large)](mailto:mateuseap@mateuseap.com)
-[![Medium](https://img.shields.io/badge/Medium-%23000000?style=flat&logo=medium&logoColor=white&size=large)](https://medium.com/@mateuselias)
-[![mateuseap.com | Portfolio](https://img.shields.io/badge/mateuseap.com%20%7C%20Portfolio-%23007A7A?style=flat&logo=ghost&logoColor=white&size=large)](https://www.mateuseap.com/)
-[![blog.mateuseap.com | Blog](https://img.shields.io/badge/blog.mateuseap.com%20%7C%20Blog-%239C3D3D?style=flat&logo=ghost&logoColor=white&size=large)](https://blog.mateuseap.com/)
+**Software Engineer · Full-Stack Development**
+
+[![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat&logo=gitlab&logoColor=white)](https://gitlab.com/zunaid.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/zunaiddev/)
+[![Email](https://img.shields.io/badge/Email-6D4AFF?style=flat&logo=protonmail&logoColor=white)](mailto:zunaid.app@proton.me)
 
 ```bash
-mateus@pc:~$ sudo chmod a+x welcome.sh && ./welcome.sh
+zunaid@linux:~$ bash welcome.sh
+
                                               .--.      ________________________
   _     _   _   _                   _        |o_o |    < Welcome to my profile! >
- | |__ (_) | |_| |__   ___ _ __ ___| |       |:_/ |     ------------------------      
- | '_ \| | | __| '_ \ / _ \ '__/ _ \ |      //   \ \   /  
+ | |__ (_) | |_| |__   ___ _ __ ___| |       |:_/ |     ------------------------
+ | '_ \| | | __| '_ \ / _ \ '__/ _ \ |      //   \ \   /
  | | | | | | |_| | | |  __/ | |  __/_|     (|     | )
  |_| |_|_|  \__|_| |_|\___|_|  \___(_)    /'\_   _/`\
                                           \___)=(___/
-
 ```
 
-#### 👨‍💻 About Me
+## About Me
 
-Hi, I'm Zunaid, a Software Engineer. I build web applications and backend systems.
+I build web applications and backend systems with Java, Spring Boot, TypeScript, and React. My recent work includes a multi-tenant field service platform and a CRM with real-time messaging.
 
-- 🛠️ I enjoy designing APIs and building responsive interfaces.
-- 🚀 I’m currently exploring real-time features and multi-tenant SaaS architecture.
+## Technologies
 
-#### 📈 My GitHub Stats
+| Area | Technologies |
+| --- | --- |
+| Languages | Java, TypeScript, JavaScript |
+| Backend | Spring Boot, NestJS, Express |
+| Frontend | React, Tailwind CSS |
+| Databases and caching | PostgreSQL, MySQL, MongoDB, Redis |
+| Real-time communication | WebSocket, STOMP, Socket.IO |
+| Development and deployment | Docker, GitHub Actions |
 
-<div id="my-stats">
-  <img height="180" alt="Zunaid's GitHub stats" src="https://github-readme-stats-inky-nu-25.vercel.app/api?username=zunaiddev&amp;theme=aura_dark&amp;show_icons=true&amp;count_private=true&amp;cache_seconds=86400" />
-  <img height="180" alt="Zunaid's GitHub contribution streak" src="https://streak-stats.demolab.com/?user=zunaiddev&amp;theme=aura-dark" />
-</div>
+## GitHub Activity
+
+<img height="160" alt="Zunaid's GitHub statistics" src="https://github-readme-stats-inky-nu-25.vercel.app/api?username=zunaiddev&amp;theme=aura_dark&amp;show_icons=true&amp;count_private=true&amp;cache_seconds=86400" />
+<img height="160" alt="Zunaid's GitHub contribution streak" src="https://streak-stats.demolab.com/?user=zunaiddev&amp;theme=aura-dark" />
+
+![GitHub profile views](https://komarev.com/ghpvc/?username=zunaiddev&color=374151)
